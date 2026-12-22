@@ -2,6 +2,8 @@
 
 BepInEx mod for the game Peripeteia. Set up the third-person camera live in the game; Marie turns to face where you aim.
 
+**Download:** [Third Person Editor on ModDB](https://www.moddb.com/games/peripeteia/addons/third-person-editor)
+
 See [README.txt](README.txt) for the full guide, settings and changelog.
 
 ## Install
